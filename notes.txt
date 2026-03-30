@@ -1,0 +1,3 @@
+I am succesfully completing this tasks, even though it was a bit challenging.
+I have learned how to create branchase and manage files in Git.
+Everything is working perfectly in my project in my project now.
